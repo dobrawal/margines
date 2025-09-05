@@ -1,0 +1,36 @@
+body
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#blaszka
+{
+    border: 4px solid black;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    width: 250px;
+}
+
+#pizza
+{
+    border: 4px solid rgb(247, 179, 53);
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px;
+    padding: 10px;
+}
+
+#sos
+{
+    border: 4px solid rgb(216, 35, 35);
+    border-radius: 50px;
+    height: 300px;
+    width: 150px;
+}
